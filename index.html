@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FPGA & ASIC Engineer | Michael Granberry</title>
-<meta name="description" content="Michael Granberry’s computer engineering portfolio, featuring FPGA verification, embedded flight controllers and autonomous robots.">
+<title>FPGA Design &amp; Verification Engineer | Michael Granberry</title>
+<meta name="description" content="Michael Granberry designs FPGA prototypes at Boeing. Explore his SystemVerilog RTL, PCIe integration, UVM verification and flight controller projects.">
 <link rel="icon" href="images/favicon.ico">
 <link rel="stylesheet" href="css/portfolio.css">
 </head>
@@ -12,25 +12,24 @@
 <header><nav>
 <a class="brand" href="#home"><img src="images/Artboard%201@4x.png" alt="">Michael Granberry</a>
 <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a>
-<a class="resume" href="https://drive.google.com/file/d/1UnXUlVBhic9ewdnT-She10rT9VFmL9rg/view">Résumé ↗</a>
+<a class="resume" href="michael-granberry.pdf">Résumé ↗</a>
 </nav></header>
 <main>
-
 <section class="hero">
-<div><small>Computer engineer</small>
+<div><small>FPGA Design &amp; Verification Engineer</small>
 <h1>Michael<br>Granberry<span>.</span></h1>
-<p>FPGA &amp; ASIC design and verification engineer at Boeing. I build flight controllers and autonomous robots in my spare time.</p>
+<p>I design and verify digital systems at Boeing. Outside of work, I build flight controllers and autonomous robots.</p>
 <div class="actions"><a class="primary" href="#projects">View projects ↓</a><a href="https://github.com/michaelgranberryii">GitHub ↗</a></div></div>
 <img src="images/silicon.svg" alt="">
 </section>
 <section id="projects"><small>01 / Portfolio</small><h2>Featured projects</h2>
 <div class="cards">
-<article><img loading="lazy" src="images/rp2040-flight-controller.png" alt="RP2040 Flight Controller">
-<div><em>KiCad / C++</em><h3>RP2040 Flight Controller</h3><p>I’m designing a quadcopter PCB around the RP2040, with an IMU, barometer, magnetometer and outputs for four motors.</p><aside>In development</aside></div></article>
 <article><img loading="lazy" src="images/flight-controller-bottom-cropped.png" alt="Xilinx Zynq-7000 Flight Controller">
-<div><em>Verilog / C</em><h3>Xilinx Zynq-7000 Flight Controller</h3><p>Two PID control modes let a quadcopter switch between acrobatic flight and self-leveling on a Zybo Z7-10.</p><aside><a href="https://github.com/michaelgranberryii/xilinx-zynq-7000-flight-controller">GitHub ↗</a></aside></div></article>
+<div><em>Vivado / Vitis / KiCad</em><h3>Xilinx Zynq-7000 Flight Controller</h3><p>I integrated AXI peripherals in Vivado and designed a Pmod board for the sensors, motors and receiver. The controller supports rate and self-leveling modes.</p><aside><a href="https://github.com/michaelgranberryii/xilinx-zynq-7000-flight-controller">GitHub ↗</a></aside></div></article>
+<article><img loading="lazy" src="images/rp2040-flight-controller.png" alt="RP2040 Flight Controller">
+<div><em>KiCad / C++</em><h3>RP2040 Flight Controller</h3><p>I designed a quadcopter PCB with an IMU, barometer and magnetometer. My C++ firmware uses cascaded PID loops for self-leveling and altitude hold.</p><aside>In development</aside></div></article>
 <article><img loading="lazy" src="images/Mars-Mission-Emulation-Cover.png" alt="Mars Mission Emulation">
-<div><em>Python / OpenCV</em><h3>Mars Mission Emulation</h3><p>A drone spots objects and directs a ground robot over Bluetooth. Our team placed third in CSUN’s senior design contest.</p><aside><a href="https://www.hackster.io/512283/mars-mission-emulation-1c05ca">Competition entry ↗</a> <a href="https://github.com/csun-opencv/Mars-Mission-Emulation">GitHub ↗</a></aside></div></article>
+<div><em>Python / OpenCV</em><h3>Mars Mission Emulation</h3><p>A drone spots objects and directs a ground robot over Bluetooth. We placed in the top 20 in OpenCV’s AI competition and third in CSUN’s senior design contest.</p><aside><a href="https://www.hackster.io/512283/mars-mission-emulation-1c05ca">Competition entry ↗</a> <a href="https://github.com/csun-opencv/Mars-Mission-Emulation">GitHub ↗</a></aside></div></article>
 </div><details class="archive"><summary>More projects (7)</summary>
 <div class="row"><h3>Smart Pallet Autonomous Robot</h3><p>A Jetson Nano combines sonar, LiDAR and camera data in ROS to steer a Roomba around obstacles.</p><a href="https://github.com/michaelgranberryii/smart-pallet-autonomous-robot-ros-ws">GitHub ↗</a></div>
 <div class="row"><h3>Xilinx FPGA Projects</h3><p>Digital logic designs for the Zybo Z7-10 using VHDL, SystemVerilog and Pmod peripherals.</p><a href="https://github.com/michaelgranberryii/FPGA-Projects">GitHub ↗</a></div>
@@ -41,23 +40,21 @@
 <div class="row"><h3>Gaussian Elimination</h3><p>A MATLAB implementation of row reduction applied to traffic flow through a road network.</p><a href="https://github.com/michaelgranberryii/gaussian-elimination">GitHub ↗</a></div>
 </details></section>
 <section id="experience"><small>02 / Career</small><h2>Experience</h2>
-<details><summary><em>October 2024 – Present</em><b>FPGA Verification / Design Engineer<span>Boeing Defense Space & Security · El Segundo, CA</span></b></summary>
-<ul><li>Supported pre-silicon verification for internal function blocks on radiation-hardened FPGA.</li>
-<li>Verified an RS485 block utilizing a custom UART interface using UVM and SystemVerilog Assertions with both directed and constrained-random stimulus.</li>
-<li>Drafted directed tests to increase code and functional coverage in unit tests by running regression in vManager.</li>
-<li>Collaborated with firmware architects and engineers to capture scope and develop verification plans & objectives.</li>
-<li>Debugged defects with designers by developing prediction logic in accordance with requirements.</li>
-<li>Assisted in requirement revision to provide verification team with clear & achievable metrics to verify.</li>
-<li>Set up evaluation boards in lab for internal research, development, and testing.</li>
+<details open><summary><em>October 2024 – Present</em><b>FPGA Design / Verification Engineer<span>Boeing Defense, Space &amp; Security · El Segundo, CA</span></b></summary>
+<ul><li>Designed and integrated a PCIe Root Complex with QDMA in a dual-PL configuration on AMD Versal evaluation boards using Vivado IP Integrator.</li>
+<li>Wrote synthesizable SystemVerilog RTL for FPGA prototypes and built bare-metal tests in Vitis to check PCIe link training, device enumeration and memory transfers.</li>
+<li>Designed a custom PCIe adapter in KiCad that prevented a two-month project delay. My work on Versal Gen 2 prototyping earned Boeing’s 2026 World-Class Engineering Award for Growth.</li>
+<li>Built a UVM environment for an RS-485 interface, combining directed and constrained-random tests with SystemVerilog Assertions.</li>
+<li>Ran regressions in Cadence vManager and used reference models to trace simulation failures to RTL defects.</li>
 </ul></details>
 <details><summary><em>February 2024 – October 2024</em><b>Mixed Signal ASIC Characterization Engineer<span>Teradyne · Agoura Hills, CA</span></b></summary>
-<ul><li>Develop and implement ASIC characterization.</li>
-<li>Program and debug ASICs using bench top equipment.</li>
+<ul><li>Led a mixed-signal ASIC characterization project, overseeing development of the test PCB and VBA scripts for automated testing and data collection.</li>
+<li>Worked with design engineers to troubleshoot ASICs on the bench.</li>
 </ul></details>
 <details><summary><em>June 2023 – February 2024</em><b>Mixed Signal ASIC Engineer Intern<span>Teradyne · Agoura Hills, CA</span></b></summary>
-<ul><li>Conducted ESD tests contributing to research on ASIC robustness and mitigation of ESD damage during user interactions.</li>
-<li>Created software for efficient testing and data reporting.</li>
 <li>Developed SystemVerilog code for an FPGA used for testing mixed-signal ASIC chips.</li>
+<li>Created software for efficient testing and data reporting.</li>
+<ul><li>Conducted ESD tests contributing to research on ASIC robustness and mitigation of ESD damage during user interactions.</li>
 <li>Hardware setup for test development of mixed-signal ASIC test chips.</li>
 <li>Developed features and tools in VBA for the VBA IDE that significantly improved the team's coding productivity.</li>
 </ul></details>
@@ -94,15 +91,18 @@
 </section>
 <section id="about"><small>03 / Background</small><h2>About me</h2>
 <div class="bio"><img loading="lazy" src="images/me.jpg" alt="Michael Granberry">
-<div><p>I’m Michael, a computer engineer working on FPGA and ASIC verification at Boeing Defense, Space &amp; Security. My favorite projects connect digital logic to the physical world, from stabilizing a quadcopter to helping a robot navigate a room.</p>
+<div><p>I’m a computer engineer with a passion for FPGA design, digital architecture, and embedded systems. I enjoy turning an idea into working hardware, whether I’m writing RTL, integrating an SoC, or bringing up a prototype in the lab. I draw on my background in verification to design more reliable and robust systems.</p><p>Outside Boeing, I build flight controllers and share embedded systems tutorials through <a href="https://www.instagram.com/codeontheedge/">Code on the Edge ↗</a>.</p>
 <a href="https://www.linkedin.com/in/michaelgranberryii/">LinkedIn ↗</a> &nbsp; <a href="https://www.youtube.com/@codeontheedge">YouTube ↗</a></div></div>
 <div class="columns"><div><h3>Education</h3>
 <p>California State University, Northridge · 2023<br>BS in Computer Engineering, cum laude<br>Minor in Computer Science</p>
 <p>Santa Monica College · 2020<br>AA in General Science, Honors</p>
-<a href="https://www.udemy.com/certificate/UC-cc426041-0cef-43c4-96b1-499a129aa5d1/">Embedded System Design with Xilinx Zynq SoC and Vitis IDE ↗</a> · <a href="https://github.com/michaelgranberryii/Embedded-System-Design-with-Xilinx-Zynq-SoC-and-Vitis-IDE">Code ↗</a></div>
+<h3>Continuing education</h3>
+<p>Embedded System Design with Xilinx Zynq SoC and Vitis IDE<br>
+<a href="https://www.udemy.com/certificate/UC-cc426041-0cef-43c4-96b1-499a129aa5d1/">Certificate ↗</a> · <a href="https://github.com/michaelgranberryii/Embedded-System-Design-with-Xilinx-Zynq-SoC-and-Vitis-IDE">Course code ↗</a></p></div>
 <div><h3>Technical skills</h3>
-<p><em>Digital design</em><br>SystemVerilog, UVM, VHDL, Vivado, Vitis, Quartus</p>
-<p><em>Embedded systems</em><br>C/C++, ARM, STM32, SPI, I²C, UART, PWM</p>
+<p><em>FPGA &amp; RTL design</em><br>SystemVerilog, Verilog, VHDL, Vivado IP Integrator, Quartus, AXI, PCIe, QDMA</p>
+<p><em>Verification</em><br>UVM, SystemVerilog Assertions, constrained-random testing, functional coverage, Cadence vManager</p>
+<p><em>Embedded systems &amp; PCB design</em><br>KiCad, C/C++, Vitis, ARM, STM32, SPI, I²C, UART, PWM</p>
 <p><em>Robotics &amp; software</em><br>Python, ROS, OpenCV, Linux, MATLAB, C#, Git</p></div></div>
 </section></main>
 <footer><span>© <span id="year"></span> Michael Granberry</span>

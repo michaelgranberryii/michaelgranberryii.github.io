@@ -78,4 +78,4 @@ footer{gap:14px}
 footer>span{width:100%}
 .actions{font-size:14px;margin-top:22px}
 }
-@media(min-width:460px) and (max-width:740px){nav{display:grid;grid-template-columns:1fr 1fr 1fr}.brand{grid-column:span 2;width:auto}.resume{justify-self:end}nav>a{text-align:center}}
+@media(min-width:460px) and (max-width:740px){nav{display:grid;grid-template-columns:repeat(4,1fr)}.brand{grid-column:span 3;width:auto}.resume{justify-self:end}nav>a{text-align:center}}

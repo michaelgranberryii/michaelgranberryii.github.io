@@ -1,0 +1,81 @@
+:root{color-scheme:dark;--ink:#f2f7ff;--blue:#64e4ff;--line:#233349;--muted:#abbdd2}
+*{box-sizing:border-box}
+body{margin:0;background:#080f1c;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main,nav,footer{width:min(1120px,89%);margin:auto}
+header{border-bottom:1px solid var(--line)}
+nav,footer,.actions,aside,.brand,summary,.bio{display:flex;align-items:center;gap:28px}
+nav,footer{font-size:14px;padding:21px 0}
+a{color:var(--blue);text-decoration:none;font-weight:600}
+a:hover,summary:hover{color:white;text-decoration:underline;text-underline-offset:5px}
+nav a,.actions a{color:var(--ink)}
+.brand{margin-right:auto;gap:12px;font-size:17px;letter-spacing:-.5px}
+.brand img{height:37px}
+.resume,.actions a{padding:9px 17px;border:1px solid #425571;border-radius:8px}
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:49% 51%;align-items:center;padding:80px 0}
+.hero img{width:111%;margin-left:-6%}
+small,em{color:var(--blue);font:600 13px/1.5 monospace;letter-spacing:1px}
+small{text-transform:uppercase;letter-spacing:2px}
+small:before{content:"";display:inline-block;width:30px;border-top:2px solid;vertical-align:middle;margin-right:12px}
+h1,h2,h3{line-height:1.1;letter-spacing:-.04em;margin:0}
+h1{font-size:clamp(54px,7.7vw,96px);letter-spacing:-.065em;line-height:.99;margin:24px 0}
+h1 span{color:var(--blue)}
+p,li,b span,footer{color:var(--muted)}
+.hero p,.bio p,.study p{font-size:clamp(17px,1.55vw,21px);max-width:46ch}
+.actions{gap:14px;margin-top:32px}
+.actions a{padding:13px 22px}
+.actions .primary{background:var(--blue);color:#061326;border-color:transparent}
+h2{font-size:clamp(34px,4vw,52px);margin:12px 0 36px}
+h3{font-size:23px;line-height:1.25}
+.cards,.columns,.row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+article{display:flex;flex-direction:column;background:#101c2e;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+article img{width:100%;aspect-ratio:1.45;object-fit:cover}
+article div{padding:24px;display:flex;flex-direction:column;flex:1}
+article h3{margin-top:10px}
+aside{margin-top:auto;color:var(--blue);gap:14px;font-size:14px}
+.archive,.group,.columns{margin-top:40px}
+details,.row{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:24px 0;list-style:none;font-size:19px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;color:var(--blue);font-size:26px}
+details[open]>summary:after{content:'−'}
+summary em{flex:0 0 260px}
+b span{display:block;font-size:15px;font-weight:400}
+ul{max-width:75ch;margin:0 auto 28px}
+li{margin-bottom:8px}
+.row{grid-template-columns:1fr 2fr auto;align-items:center;padding:12px 0}
+.group{margin-bottom:18px}
+.bio img{width:170px;border-radius:50%}
+.bio p{max-width:65ch;margin-top:0}
+.columns{grid-template-columns:1fr 1fr;gap:46px}
+footer{flex-wrap:wrap;padding:36px 0}
+footer>span{margin-right:auto}
+.study{max-width:800px;margin:auto}
+.study p{max-width:none}
+figure{margin:42px 0}
+figure img{width:100%;border-radius:12px}
+@media(max-width:900px){
+.cards,.row{grid-template-columns:1fr}
+.row{gap:6px;padding:20px 0}
+nav{gap:15px}
+summary em{flex-basis:200px}
+.actions a{padding:11px 14px}
+}
+@media(max-width:740px){
+nav{flex-wrap:wrap;justify-content:space-between;padding:14px 0;gap:10px}
+.resume{order:-1}
+.brand{order:-2;width:calc(100% - 115px);font-size:15px}
+.hero,.columns{grid-template-columns:1fr}
+.hero{padding:44px 0 16px}
+h1{font-size:clamp(48px,13vw,78px);margin:15px 0}
+.hero img{width:100%;max-width:405px;margin:14px auto 0}
+section{padding:48px 0}
+summary,.bio{display:block;position:relative;padding-right:25px}
+summary:after{position:absolute;right:0;top:22px}
+summary b{display:block;margin-top:6px}
+.bio img{width:114px;margin-bottom:14px}
+footer{gap:14px}
+footer>span{width:100%}
+.actions{font-size:14px;margin-top:22px}
+}
+@media(min-width:460px) and (max-width:740px){nav{display:grid;grid-template-columns:1fr 1fr 1fr}.brand{grid-column:span 2;width:auto}.resume{justify-self:end}nav>a{text-align:center}}

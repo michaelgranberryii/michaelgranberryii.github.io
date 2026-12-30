@@ -1,871 +1,111 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Page Title -->
-    <title>Michael Granberry</title>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" 
-    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- Font Awesome -->
-    <script src="https://kit.fontawesome.com/063ff84f2e.js" crossorigin="anonymous"></script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FPGA & ASIC Engineer | Michael Granberry</title>
+<meta name="description" content="Michael Granberry’s computer engineering portfolio, featuring FPGA verification, embedded flight controllers and autonomous robots.">
+<link rel="icon" href="images/favicon.ico">
+<link rel="stylesheet" href="css/portfolio.css">
 </head>
-<body>
+<body id="home">
+<header><nav>
+<a class="brand" href="#home"><img src="images/Artboard%201@4x.png" alt="">Michael Granberry</a>
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a>
+<a class="resume" href="https://drive.google.com/file/d/1UnXUlVBhic9ewdnT-She10rT9VFmL9rg/view">Résumé ↗</a>
+</nav></header>
+<main>
 
-    <!-- Start #navbar -->
-    <section id="navbar">
-        <div>
-            <nav class="navbar fixed-top navbar-expand-md navbar-dark bg-dark">
-
-                <!-- narbar brand -->
-                <a href="#home">
-                    <img class="navbar-brand navlogo" src="images/Artboard 1@4x.png" alt="logo img">
-                </a>
-                
-                <!-- narbar burger -->
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <!-- narbar menu -->
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about"> About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#projects"> Projects</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#experience"> Experience</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#education"> Education</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contacts"> Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </nav>
-    </section>
-    <!-- End #navbar -->
-
-    <!-- Start #home  -->
-    <section id="home">
-        <div class="landing-text color-overlay">
-            <h1>Michael Granberry</h1>
-            <h2>Computer Engineer</h2>
-            <hr>
-            <h4 style="color: white;">Check out my <a class="btn btn-primary btn-sm" href="#projects">Projects</a></h4>
-            <a class="a-icon" href="https://www.linkedin.com/in/michaelgranberryii/" target="_blank"><i class="home-icon fa-brands fa-linkedin"></i></a>
-            <a class="a-icon" href="https://github.com/michaelgranberryii" target="_blank"><i class="home-icon fa-brands fa-square-github"></i></a>
-            <a class="a-icon" href="https://www.youtube.com/@codeontheedge" target="_blank"><i class="home-icon fa fa-youtube"></i></a>
-            <a class="a-icon" href="https://drive.google.com/file/d/1UnXUlVBhic9ewdnT-She10rT9VFmL9rg/view" target="_blank"><i class="home-icon fa-solid fa-file-lines"></i></a>
-        </div>
-    </section>
-    <!-- End #home -->
-
-    <!-- Start #about -->
-    <section id="about" class="white-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-auto">
-                    <h3>About</h3>
-                </div>
-            </div>
-            <div class="row">
-                <!--  -->
-                <div class="col-12 col-md-3 col-lg-3
-                d-flex justify-content-center">
-                    <div class="profile-img card border-0">
-                        <img src="images/me.jpg" alt="Sonar Integration - DMSP" class="project-img card-img-top">
-                    </div>
-                </div>
-                <!--  -->
-                <div class="col-lg-9
-                            col-md-9
-                            col-sm-12">
-                    <p>
-                        Hi, I’m Michael Granberry and welcome to my portfolio site. 👨🏽‍💻
-                    </p>
-                    <p>
-                        In Fall 2023, I received a bachelor's degree in computer engineering with a minor in computer science from California State University, Northridge (CSUN).
-                    </p>
-                    <p>
-                        I work at Boeing (BDS) as a FPGA/ASIC Design and Verifcation Engineer. Beyond my professional endeavors, I enjoy embedded systems, robotics, computer vision, and FPGA development for both personal and academic purposes.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- End #about -->
-
-    <!-- Start #projects -->
-    <section id="projects" class="alt-section">
-        <div class="container ">
-            
-            <div class="row">
-                <div class="col-auto">
-                    <h3>Projects</h3>
-                </div>
-            </div>
-
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/rp2040-flight-controller.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">RP2040 Flight Controller</h5>
-                        <h6>KiCAD, C, Cpp</h6>
-                        <br>
-                        <p class="card-text">Building a custom PCB flight controller for a quadcopter drone using Raspberry Pi’s RP2040! It packs in an LSM6DSOX IMU (SPI), BMP390 barometer (SPI), and MMC5603 magnetometer (I2C), plus connections for GPS (UART), 4 motors (PWM), receiver (PPM), Remote ID, and power. Still a work in progress — stay tuned for updates!</p>
-                        </div>
-                        <div class="card-footer">
-                            <!-- <a href="https://github.com/michaelgranberryii/xilinx-zynq-7000-flight-controller" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a> -->
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/flight-controller-bottom-cropped.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">Xilinx Zynq-7000 Flight Controller</h5>
-                        <h6>Xilinx Zynq-7000 SoC, C, Verilog, Vivado, Vitis, Sesnor Integration</h6>
-                        <br>
-                        <p class="card-text">This is a custom flight controller for a quadcopter drone, implemented on a Zynq-7000 SoC on the Zybo Z7-10 FPGA SoC Development Board. The flight controller uses PID controllers along with a MPU-6050 | 3 Axis Accelerometer Gyroscope for flight stability. Two flight modes are available: Rate Mode (Acro Mode) which uses a single loop PID controller and Stabilize Mode (Self-Leveling Mode) which uses a dual loop PID controller.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/michaelgranberryii/xilinx-zynq-7000-flight-controller" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/Mars-Mission-Emulation-Cover.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">Mars Mission Emulation</h5>
-                        <h6>C, Python, OpenCV, Raspberry Pi, TIMSP32 MCU, Drone, TI-RSLK Wheeled Robot, Ubuntu Linux</h6>
-                        <br>
-                        <p class="card-text">This project is an object detection drone wirelessly commanding a wheeled robot to perform tasks, mimicking the NASA's Mars Exploration Mission. The project was entered into an <a href="https://www.hackster.io/512283/mars-mission-emulation-1c05ca" target="_blank">OpenCV competition</a> in 2023 and was recognized and congratulated by the OpenCV CEO for being in the top 20 submissions.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/csun-opencv/Mars-Mission-Emulation" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Projet -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/dmsp.jpg" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">Smart Pallet Autonomous Robot</h5>
-                        <h6>ROS, Python, OpenCV, Jetson Nano, Sonar, LiDAR, Thermal Camera, Pi Camera, Ubuntu Linux</h6>
-                        <br>
-                        <p class="card-text">This project revolves around aggregating data from several different sensors, and fusing this information together using the Robot Operating System (ROS) on a Nvidia Jetson Nano to guide a Roomba successfully through obstacles. The robot fused multiple sonars, LiDAR, thermal camera, and a HD webcam.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/michaelgranberryii/smart-pallet-autonomous-robot-ros-ws" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/pr3-main-form.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">PR3 Hotel Management System</h5>
-                        <h6>C#, .NET, WinForms, MS Test, JSON, Firebae Database</h6>
-                        <br>
-                        <p class="card-text">This application in C# allows the front desk employee to perform necessary operations such as check-in/check-out of a guest, view a report of available/occupied rooms, and look up the name of a particular guest along with their room number. Guess information is stored in Google's Realtime Firebase database.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/PR3-Hotel-Manager/PR3" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/hot-cold-guess-game.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">Xilinx FPGA Projects</h5>
-                        <h6>VHDL, Vivado, Zybo Z7-10, VHDL, System Verilog</h6>
-                        <br>
-                        <p class="card-text">A collection of FPGA projects written in VHDL and System Verilog. The projects utilized several PMODs interfaced with the Zybo Z7-10 development board. The projects were developed in Xilinx Vivado.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/michaelgranberryii/FPGA-Projects" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/soc-placeholder.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">SoC Projects</h5>
-                        <h6>Zybo Z7-10, STM32, Raspberry Pico, UART, I2C, DMA, Timers, Arm Architecture, FreeRtos, C++, C</h6>
-                        <br>
-                        <p class="card-text">A collection of SoC projects using various microcontrollers, such as a STM32 Nulceo board, Raspberry Pi Pico, and a Zybo Z7-10 development board. The projects utilized serval PMODs and microprocessor peripherals, and are written in C/Cpp.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/michaelgranberryii/SoC-Projects" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/ti-robot-placeholder.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                            <h5 class="card-title">Kian TI Robot Projects</h5>
-                            <h6>TISMP32, TI-RSLK MAX, ADC, GPIO, I2C, UART, SPI, Sensors, Motors, PWM, Tachometer, PID Controller, C</h6>
-                            <br>
-                            <p class="card-text">A collection of robotics projects developed on the TI-RSLK robot kit. The projects span a broad range of topics from serial communication, tachometer, light sensors, distance sensors, timers, ACDs, GPIOs, and object avoidance / follower algorithms. </p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/michaelgranberryii/TI-RSLK-Robot-Projects" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/nor-rom/nor-rom-array.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                            <h5 class="card-title">NOR-ROM Memory & D-FF Shift Register</h5>
-                            <h6>PSPICE, CMOS, CD4007 IC, 7474 IC</h6>
-                            <br>
-                            <p class="card-text">This project consisted of designing, simulating, and building a 4x4 NOR-ROM memory unit using the CMOS CD4007 IC. The 2-to-4 decoder needed to test the 4X4 ROM is modeled by a 4-bit shift register. This is done by cascading four 7474 IC D-flipflops.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="nor-rom.html" target="" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-link fa-lg"></i>View Project</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-                <!-- Start Project -->
-                <div class="col">
-                    <div class="card h-100">
-                        <img src="images/ge.png" class="card-img-top" alt="...">
-                        <div class="card-body">
-                        <h5 class="card-title">Gaussian Elimination</h5>
-                        <h6>MatLab, Linear Algebra</h6>
-                        <br>
-                        <p>This project consisted of recreating MATLAB's Reduced Row Echelon Form predefined function, rref(). The new function was used to solve a traffic flow density network by converting the network into a incidence matrix.</p>
-
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://github.com/michaelgranberryii/gaussian-elimination" target="_blank" class="card-link btn btn-primary"><i class="view-code-icon fa-solid fa-file-code fa-lg"></i>View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- End Project -->
-
-            </div>
-        </div>
-    </section>
-    <!-- End #projects -->
-
-    <!-- Start #experience -->
-    <section id="experience">
-        <div class="container">
-            <div class="row">
-                <div class="col-auto">
-                    <h3>Experience</h3>
-                </div> 
-            </div>
-
-            <div class="row">
-                <div>
-                    <!-- Start break -->
-                    <br>
-                    <!-- End break -->
-                </div>
-                <div class="col-auto">
-                    <h4>Work Experience</h4>
-                </div> 
-                <div>
-                    <!-- Start break -->
-                    <br>
-                    <!-- End break -->
-                </div>
-            </div>
-
-            <div class="row gy-3">
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                           <div class="col-lg-9 col-md-12">
-                                <h4>FPGA Verification / Design Engineer</h4>
-                                <h5>Boeing Defense Space & Security</h5>
-                           </div>
-                           <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">October 2024 – Present</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">El Segundo, CA</h6>
-                                    </div>
-                                </div>
-                           </div>
-                        </div>
-                        <ul>
-                            <!-- <li>Space Electronics</li> -->
-                            <li>Supported pre-silicon verification for internal function blocks on radiation-hardened FPGA.</li>
-                            <li>Verified an RS485 block utilizing a custom UART interface using UVM and SystemVerilog Assertions with both directed and constrained-random stimulus.</li>
-                            <li>Drafted directed tests to increase code and functional coverage in unit tests by running regression in vManager.</li>
-                            <li>Collaborated with firmware architects and engineers to capture scope and develop verification plans & objectives.</li>
-                            <li>Debugged defects with designers by developing prediction logic in accordance with requirements.</li>
-                            <li>Assisted in requirement revision to provide verification team with clear & achievable metrics to verify.</li>
-                            <li>Setup evaluation boards in lab for internal research, development, and testing.</li>
-                        </ul> 
-                    </div>
-                </div>
-                <!-- End work -->
-
-                <!-- Start break -->
-                <hr class="solid">
-                <!-- End break -->
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                           <div class="col-lg-9 col-md-12">
-                                <h4>Mixed Signal ASIC Characterization Engineer </h4>
-                                <h5>Teradyne</h5>
-                           </div>
-                           <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">February 2024 – October 2024</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">Agoura Hills, CA</h6>
-                                    </div>
-                                </div>
-                           </div>
-                        </div>
-                        <ul>
-                            <li>Develop and implement ASIC characterization.</li>
-                            <li>Program and debug ASICs using bench top equipment.</li>
-                        </ul> 
-                    </div>
-                </div>
-                <!-- End work -->
-
-
-                <!-- Start break -->
-                <hr class="solid">
-                <!-- End break -->
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                           <div class="col-lg-9 col-md-12">
-                                <h4>Mixed Signal ASIC Engineer Intern </h4>
-                                <h5>Teradyne</h5>
-                           </div>
-                           <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">June 2023 – February 2024</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">Agoura Hills, CA</h6>
-                                    </div>
-                                </div>
-                           </div>
-                        </div>
-                        <ul>
-                            <li>Conducted ESD tests contributing to research on ASIC robustness and mitigation of ESD damage during user interactions.</li>
-                            <li>Created software for efficient testing and data reporting.</li>
-                            <li>Developed SystemVerilog code for an FPGA used for testing mixed-signal ASIC chips.</li>
-                            <li>Hardware setup for test development of mixed-signal ASIC test chips.</li>
-                            <li>Developed features and tools in VBA for the VBA IDE that significantly improved the team's coding productivity.</li>
-                        </ul> 
-                    </div>
-                </div>
-                <!-- End work -->
-
-                <!-- Start break -->
-                <hr class="solid">
-                <!-- End break -->
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                           <div class="col-lg-9 col-md-12">
-                                <h4>ECE Instructional Student Assistant – <a href="https://catalog.csun.edu/academics/ece/courses/ece-320l/" target="_blank">Digital Electronics Lab</a></h4>
-                                <h5>California State University, Northridge ECE Department</h5>
-                           </div>
-                           <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">February 2022 – May 2023</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-4">
-                                        <h6 class="date-location-h5">Northridge, CA</h6>
-                                    </div>
-                                </div>
-                           </div>
-                        </div>
-                        <ul>
-                            <li>Assisted students in building combinational and sequential digital circuits that met specific design requirements.</li>
-                            <li>Performed schematic design and simulations in PSPICE for circuit verification with students.</li>
-                            <li>Helped students debug their digital logic circuits.</li>
-                            <li>Developed lab experiments for the professor and prepared lab equipment for upcoming experiments.</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- End work -->
-
-                <!-- Start break -->
-                <hr class="solid">
-                <!-- End break -->
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                <h4>ECE Instructional Student Assistant – <a href="https://catalog.csun.edu/academics/ece/courses/ece-340l/" target="_blank">Analog Electronics Lab</a></h4>
-                                <h5>California State University, Northridge ECE Department</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                 <div class="row">
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">February 2022 – May 2023</h6>
-                                     </div>
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">Northridge, CA</h6>
-                                     </div>
-                                 </div>
-                            </div>
-                         </div>
-                        <ul>
-                            <li>Assisted students in building circuits using diodes, BJTs, and MOSFETs that met specific design requirements.</li>
-                            <li>Performed schematic design and simulations in PSPICE for circuit verification with students.</li>
-                            <li>Held weekly office hours and tutorial sessions on designing fundamental BJT and MOSFET amplifiers.</li>
-                            <li>Helped students debug their analog circuits.</li>
-                            <li>Prepared lab equipment for upcoming lab experiments by calculating required circuit component values.</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- End work -->
-            </div>
-        </div>
-
-        <!-- Start Work Projects -->
-        <div class="container">
-            <div class="row">
-                <div>
-                    <!-- Start break -->
-                    <br>
-                    <!-- End break -->
-                </div>
-                <div class="col-auto">
-                    <h4>Project Experience</h4>
-                </div> 
-                <div>
-                    <!-- Start break -->
-                    <br>
-                    <!-- End break -->
-                </div>
-            </div>
-            <div class="row gy-3">
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                 <h4>Robotics and Embedded Systems Engineer – <a href="https://github.com/csun-opencv/Mars-Mission-Emulation" target="_blank">Mars Mission Emulator</a></h4>
-                                 <h5>California State University, Northridge, ECE Department</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                 <div class="row">
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">August 2023 – December 2023</h6>
-                                     </div>
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">Northridge, CA</h6>
-                                     </div>
-                                 </div>
-                            </div>
-                         </div>
-                        <ul>
-                            <li>Co-led Mars Mission Emulation project, that involved developing an object detection drone wirelessly commanding a wheeled robot to perform tasks.</li>
-                            <li>Recognized and congratulated by the OpenCV CEO for being in the top 20 submissions in an OpenCV AI competition, as well as won 3rd place in CSUN’s senior design contest.</li>
-                            <li>Developed embedded C code for a ground robot to interface with Bluetooth virtual UART, ADC, PWM to integrate various sensors and motors for object avoidance and follower algorithms.</li>
-                            <li>Created a custom image classification model in python for a drone to identify objects of interest using OpenCV and Google Coral TPU on a Raspberry Pi 4 model B.</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- End work -->
-
-                <!-- Start break -->
-                <hr class="solid">
-                <!-- End break -->
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                 <h4>Robotics Engineer – <a href="https://github.com/michaelgranberryii/smart-pallet-autonomous-robot-ros-ws" target="_blank">Smart Pallet Autonomous Robot</a></h4>
-                                 <h5>NASA JPL – California State University, Northridge Autonomy Research Center</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                 <div class="row">
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">August 2021 – May 2023</h6>
-                                     </div>
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">Northridge, CA</h6>
-                                     </div>
-                                 </div>
-                            </div>
-                         </div>
-                        <ul>
-                            <li>Co-led Smart Pallet project, overseeing sensor integrated (multiple sonars, LiDAR, HD camera, thermal camera) with ROS (Robot Operating System) to develop an object avoidance algorithm on a Nvidia Jetson Nano.</li>
-                            <li>Utilized an image classification model to identify objects of interest with OpenCV.</li>
-                            <li>Created presentations to share and discuss progress, issues, and goals with the team. </li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- End work -->
-
-                <!-- Start break -->
-                <hr class="solid">
-                <!-- End break -->
-
-                <!-- Start work -->
-                <div class="card border-0">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                <h4>Software Engineer – <a href="https://github.com/PR3-Hotel-Manager/PR3" target="_blank">PR3 Hotel Management System</a></h4>
-                                <h5>California State University, Northridge CS</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                 <div class="row">
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">August 2022 – December 2022</h6>
-                                     </div>
-                                     <div class="col-lg-12 col-md-4">
-                                         <h6 class="date-location-h5">Northridge, CA</h6>
-                                     </div>
-                                 </div>
-                            </div>
-                         </div>
-                        <ul>
-                            <li>Developed a hotel management system using C#, WinForms, and Google Firebase Realtime Database.</li>
-                            <li>Managed a team of 3 members by delegating tasks, reviewing their code, and offering feedback.</li>
-                            <li>Created UML class diagrams, CRC cards, and a system use case diagram to plan software development.</li>
-                            <li>Used Agile software engineering methodologies, Jira project management system, GIT, and GitHub to develop software.</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- End work -->
-
-            </div>
-        </div>
-        <!-- End Work Projects -->
-    </section>
-    <!-- End #experience -->
-
-    <!-- Start #education -->
-    <section id="education" class="alt-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-auto">
-                    <h3>Education</h3>
-                </div> 
-            </div>
-
-            <div class="row">
-                <div>
-                    <!-- Start break -->
-                    <br>
-                    <!-- End break -->
-                </div>
-                <div class="col-auto">
-                    <h4>School</h4>
-                </div> 
-                <div>
-                    <!-- Start break -->
-                    <br>
-                    <!-- End break -->
-                </div>
-            </div>
-
-            <div class="schools row g-4 justify-content-center">
-                <!-- Start School -->
-                <div class="school-card card border-opacity-50" style="padding: 20px 20px;">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                <h4>California State University, Northridge</h4>
-                                <h5>Bachelor of Science: Computer Engineering, Cum Laude</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-12">
-                                        <h6 class="date-location-school">Fall 2020 – Fall 2023</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-12">
-                                        <h6 class="date-location-school">Northridge, CA</h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- End School -->
-                <!-- Start School -->
-                <div class="school-card card border-opacity-50" style="padding: 20px 20px;">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                <h4>California State University, Northridge</h4>
-                                <h5>Minor: Computer Science, Cum Laude</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-12">
-                                        <h6 class="date-location-school">Fall 2020 – Fall 2023</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-12">
-                                        <h6 class="date-location-school">Northridge, CA</h6>
-                                    </div>
-                                </div>
-                            </div>
-                            </div>
-                    </div>
-                </div>
-                <!-- End School -->
-                <!-- Start School -->
-                <div class="school-card card border-opacity-50" style="padding: 20px 20px;">
-                    <div class="card-head">
-                        <div class="row">
-                            <div class="col-lg-9 col-md-12">
-                                <h4>Santa Monica College</h4>
-                                <h5>Associate of Arts: General Science, Honors</h5>
-                            </div>
-                            <div class="col-lg-3 col-md-12">
-                                <div class="row">
-                                    <div class="col-lg-12 col-md-12">
-                                        <h6 class="date-location-school">Fall 2016 – Spring 2020</h6>
-                                    </div>
-                                    <div class="col-lg-12 col-md-12">
-                                        <h6 class="date-location-school">Santa Monica, CA</h6>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- End School -->
-            </div>
-
-            <!-- Start Certificates -->
-            <div class="row">
-                <div class="col-auto">
-                    <h4>Certificates</h4>
-                </div> 
-            </div>
-            <div class="card-head">
-                <ul>
-                    <li>
-                        <a href="https://www.udemy.com/certificate/UC-cc426041-0cef-43c4-96b1-499a129aa5d1/" target="_blank"> Embedded System Design with Xilinx Zynq SoC and Vitis IDE</a>
-                    </li>
-                            <ul>
-                                <li>
-                                    <a href="https://github.com/michaelgranberryii/Embedded-System-Design-with-Xilinx-Zynq-SoC-and-Vitis-IDE" target="_blank"> View Code on GitHub</a>
-                                </li>
-                            </ul>
-                        
-                </ul>
-            </div>
-            <!-- End Certificates -->
-
-            <!-- Start #skills -->
-            <div class="row">
-                <div class="col-auto">
-                    <h4>Skills</h4>
-                </div> 
-            </div>
-            <div id="skills" class="list-items row">
-                <div class="col">
-                        <ul>
-                            <li>C/C++</li>
-                            <li>Python</li>
-                            <li>Verilog</li>
-                            <li>VHDL</li>
-                            <li>Xilinx Vivado</li>
-                            <li>Xilinx Vitis</li>
-                            <li>Intel Quartus</li>
-                            <li>Embedded Software</li>
-                            <li>FPGA Development</li>
-                            <li>ASIC Testing</li>
-                            <li>UART</li>
-                            <li>I2C</li>
-                            <li>SPI</li>
-                            <li>Linux</li>
-                            <li>GIT</li>
-                            <li>GitHub</li>
-                            <li>GitLab</li>
-                            <li>VBA</li>
-                            <li>C#</li>
-                            <li>Swift</li>
-                            <li>Java</li>
-                            <li>ARM</li>
-                            <li>MATLAB</li>
-                            <li>Unit Testing</li>
-                            <li>ROS (Robot Operating System)</li>
-                            <li>OrCAD Capture PSPICE</li>
-                            <li>LaTeX</li>
-                            <li>Testing Equipment</li>
-                            <li>Oscilloscope</li>
-                            <li>Function Generator</li>
-                            <li>DMM</li>
-                            <li>DC Power Supply</li>
-                            <li>Circuit Components Familiarity</li>
-                            <li>Raspberry Pi</li>
-                            <li>Zybo Z7-10</li>
-                            <li>Tutoring / Teaching</li>
-                            <li>Agile Development Process</li>
-                            <li>JIRA</li>
-                            <li>Project Management</li>
-                            <li>Microsoft Word</li>
-                            <li>Microsoft Excel</li>
-                            <li>Microsoft PowerPoint</li>
-                        </ul>
-                </div>
-            </div>
-            <!-- End #skills -->
-        </div>
-    </section>
-    <!-- Start #education -->
-
-    <!-- Start #contacts -->
-    <!-- <section id="contacts">
-        <div class="container">
-            <div class="row">
-                <div class="col-auto">
-                    <h3>Contact</h3>
-                </div>
-            </div>
-            <div class="row">
-                Start #contact-form
-                <form id="contact-form" class="row g-3" action="https://formsubmit.co/f3c4276fca23542b3a70787e9c6eb2bd" method="POST">
-                    Honeypot
-                    <input type="text" name="_honey" style="display: none;">
-
-                    Disable Captcha
-                    <input type="hidden" name="_captcha" value="false">
-
-                    Success Page
-                    <input type="hidden" name="_next" value="https://www.michaelgranberryii.com/success.html">
-
-                    First Name
-                    <div class="col-md-4">
-                        <label for="firstName" class="form-label">First Name</label>
-                        <input type="text" class="form-control" name="name" id="firstName" required>
-
-                    </div>
-                    Last Name
-                    <div class="col-md-4">
-                        <label for="lastName" class="form-label">Last Name</label>
-                        <input type="text" class="form-control" name="Last&nbsp;Name" id="lastName" required>
-                    </div>
-                    Company
-                    <div class="col-md-4">
-                        <label for="company" class="form-label">Company</label>
-                        <input type="text" class="form-control" name="company" id="company" placeholder="Optional">
-                    </div>
-                    Email Info
-                    <div class="col-md-8">
-                        <label for="emailInfo" class="form-label">E-mail</label>
-                        <input type="email" class="form-control" id="emailInfo" name="email" required>
-                    </div>
-                    Phone Number
-                    <div class="col-md-4">
-                        <label for="phoneNumber" class="form-label">Phone Number</label>
-                        <input type="text" class="form-control" id="phoneNumber" name="phone" placeholder="Optional">
-                    </div>
-                    Message
-                    <div class="col-md-12">
-                        <label for="comments" class="form-label">Message</label>
-                        <textarea class="form-control" id="comments" rows="4" name="message" required></textarea>
-                    </div>
-                    Submit Button
-                    <div class="col-md-12">
-                        <button type="submit" class="btn btn-primary">Submit</button>
-                    </div>
-                </form>
-                End #contact-form
-            </div>          
-        </div>
-        
-    </section> -->
-    <!-- End #contacts -->
-
-    <!-- Start #social -->
-    <section id="footer" class="footer-section">
-        <div>
-            <a class="a-icon" href="https://www.linkedin.com/in/michaelgranberryii/" target="_blank"><i class="footer-icon fa-brands fa-linkedin"></i></a>
-            <a class="a-icon" href="https://github.com/michaelgranberryii" target="_blank"><i class="footer-icon fa-brands fa-square-github"></i></a>
-            <a class="a-icon" href="https://www.youtube.com/@codeontheedge" target="_blank"><i class="footer-icon fa fa-youtube"></i></a>
-            <a class="a-icon" href="https://drive.google.com/file/d/1UnXUlVBhic9ewdnT-She10rT9VFmL9rg/view" target="_blank"><i class="footer-icon fa-solid fa-file-lines"></i></a>
-            <h5> <i class="fa-regular fa-copyright"></i> Copyright 2024 Michael Granberry</h5>
-        </div>
-    </section>
-    <!-- End #social -->
-    <script src="js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
-  </body>
-</html>
-
+<section class="hero">
+<div><small>Computer engineer</small>
+<h1>Michael<br>Granberry<span>.</span></h1>
+<p>FPGA &amp; ASIC design and verification engineer at Boeing. I build flight controllers and autonomous robots in my spare time.</p>
+<div class="actions"><a class="primary" href="#projects">View projects ↓</a><a href="https://github.com/michaelgranberryii">GitHub ↗</a></div></div>
+<img src="images/silicon.svg" alt="">
+</section>
+<section id="projects"><small>01 / Portfolio</small><h2>Featured projects</h2>
+<div class="cards">
+<article><img loading="lazy" src="images/rp2040-flight-controller.png" alt="RP2040 Flight Controller">
+<div><em>KiCad / C++</em><h3>RP2040 Flight Controller</h3><p>I’m designing a quadcopter PCB around the RP2040, with an IMU, barometer, magnetometer and outputs for four motors.</p><aside>In development</aside></div></article>
+<article><img loading="lazy" src="images/flight-controller-bottom-cropped.png" alt="Xilinx Zynq-7000 Flight Controller">
+<div><em>Verilog / C</em><h3>Xilinx Zynq-7000 Flight Controller</h3><p>Two PID control modes let a quadcopter switch between acrobatic flight and self-leveling on a Zybo Z7-10.</p><aside><a href="https://github.com/michaelgranberryii/xilinx-zynq-7000-flight-controller">GitHub ↗</a></aside></div></article>
+<article><img loading="lazy" src="images/Mars-Mission-Emulation-Cover.png" alt="Mars Mission Emulation">
+<div><em>Python / OpenCV</em><h3>Mars Mission Emulation</h3><p>A drone spots objects and directs a ground robot over Bluetooth. Our team placed third in CSUN’s senior design contest.</p><aside><a href="https://www.hackster.io/512283/mars-mission-emulation-1c05ca">Competition entry ↗</a> <a href="https://github.com/csun-opencv/Mars-Mission-Emulation">GitHub ↗</a></aside></div></article>
+</div><details class="archive"><summary>More projects (7)</summary>
+<div class="row"><h3>Smart Pallet Autonomous Robot</h3><p>A Jetson Nano combines sonar, LiDAR and camera data in ROS to steer a Roomba around obstacles.</p><a href="https://github.com/michaelgranberryii/smart-pallet-autonomous-robot-ros-ws">GitHub ↗</a></div>
+<div class="row"><h3>Xilinx FPGA Projects</h3><p>Digital logic designs for the Zybo Z7-10 using VHDL, SystemVerilog and Pmod peripherals.</p><a href="https://github.com/michaelgranberryii/FPGA-Projects">GitHub ↗</a></div>
+<div class="row"><h3>SoC Projects</h3><p>Experiments with timers, DMA and serial interfaces on STM32, Raspberry Pi Pico and Zybo boards.</p><a href="https://github.com/michaelgranberryii/SoC-Projects">GitHub ↗</a></div>
+<div class="row"><h3>Kian TI Robot Projects</h3><p>Sensor drivers, motor control and obstacle avoidance on the TI-RSLK MAX robot.</p><a href="https://github.com/michaelgranberryii/TI-RSLK-Robot-Projects">GitHub ↗</a></div>
+<div class="row"><h3>NOR-ROM Memory & D-FF Shift Register</h3><p>A 4×4 CMOS memory array tested with a shift register built from D flip-flops.</p><a href="nor-rom.html">View project ↗</a></div>
+<div class="row"><h3>PR3 Hotel Management System</h3><p>A C# desktop app for guest check-in, room availability and booking records backed by Firebase.</p><a href="https://github.com/PR3-Hotel-Manager/PR3">GitHub ↗</a></div>
+<div class="row"><h3>Gaussian Elimination</h3><p>A MATLAB implementation of row reduction applied to traffic flow through a road network.</p><a href="https://github.com/michaelgranberryii/gaussian-elimination">GitHub ↗</a></div>
+</details></section>
+<section id="experience"><small>02 / Career</small><h2>Experience</h2>
+<details><summary><em>October 2024 – Present</em><b>FPGA Verification / Design Engineer<span>Boeing Defense Space & Security · El Segundo, CA</span></b></summary>
+<ul><li>Supported pre-silicon verification for internal function blocks on radiation-hardened FPGA.</li>
+<li>Verified an RS485 block utilizing a custom UART interface using UVM and SystemVerilog Assertions with both directed and constrained-random stimulus.</li>
+<li>Drafted directed tests to increase code and functional coverage in unit tests by running regression in vManager.</li>
+<li>Collaborated with firmware architects and engineers to capture scope and develop verification plans & objectives.</li>
+<li>Debugged defects with designers by developing prediction logic in accordance with requirements.</li>
+<li>Assisted in requirement revision to provide verification team with clear & achievable metrics to verify.</li>
+<li>Set up evaluation boards in lab for internal research, development, and testing.</li>
+</ul></details>
+<details><summary><em>February 2024 – October 2024</em><b>Mixed Signal ASIC Characterization Engineer<span>Teradyne · Agoura Hills, CA</span></b></summary>
+<ul><li>Develop and implement ASIC characterization.</li>
+<li>Program and debug ASICs using bench top equipment.</li>
+</ul></details>
+<details><summary><em>June 2023 – February 2024</em><b>Mixed Signal ASIC Engineer Intern<span>Teradyne · Agoura Hills, CA</span></b></summary>
+<ul><li>Conducted ESD tests contributing to research on ASIC robustness and mitigation of ESD damage during user interactions.</li>
+<li>Created software for efficient testing and data reporting.</li>
+<li>Developed SystemVerilog code for an FPGA used for testing mixed-signal ASIC chips.</li>
+<li>Hardware setup for test development of mixed-signal ASIC test chips.</li>
+<li>Developed features and tools in VBA for the VBA IDE that significantly improved the team's coding productivity.</li>
+</ul></details>
+<details><summary><em>February 2022 – May 2023</em><b>ECE Instructional Student Assistant – Digital Electronics Lab<span>California State University, Northridge ECE Department · Northridge, CA</span></b></summary>
+<ul><li>Assisted students in building combinational and sequential digital circuits that met specific design requirements.</li>
+<li>Performed schematic design and simulations in PSPICE for circuit verification with students.</li>
+<li>Helped students debug their digital logic circuits.</li>
+<li>Developed lab experiments for the professor and prepared lab equipment for upcoming experiments.</li>
+<li><a href="https://catalog.csun.edu/academics/ece/courses/ece-320l/">Digital Electronics Lab ↗</a></li></ul></details>
+<details><summary><em>February 2022 – May 2023</em><b>ECE Instructional Student Assistant – Analog Electronics Lab<span>California State University, Northridge ECE Department · Northridge, CA</span></b></summary>
+<ul><li>Assisted students in building circuits using diodes, BJTs, and MOSFETs that met specific design requirements.</li>
+<li>Performed schematic design and simulations in PSPICE for circuit verification with students.</li>
+<li>Held weekly office hours and tutorial sessions on designing fundamental BJT and MOSFET amplifiers.</li>
+<li>Helped students debug their analog circuits.</li>
+<li>Prepared lab equipment for upcoming lab experiments by calculating required circuit component values.</li>
+<li><a href="https://catalog.csun.edu/academics/ece/courses/ece-340l/">Analog Electronics Lab ↗</a></li></ul></details>
+<h3 class="group">Research &amp; project roles</h3><details><summary><em>August 2023 – December 2023</em><b>Robotics and Embedded Systems Engineer – Mars Mission Emulator<span>California State University, Northridge, ECE Department · Northridge, CA</span></b></summary>
+<ul><li>Co-led Mars Mission Emulation project, that involved developing an object detection drone wirelessly commanding a wheeled robot to perform tasks.</li>
+<li>Recognized and congratulated by the OpenCV CEO for being in the top 20 submissions in an OpenCV AI competition, as well as won 3rd place in CSUN’s senior design contest.</li>
+<li>Developed embedded C code for a ground robot to interface with Bluetooth virtual UART, ADC, PWM to integrate various sensors and motors for object avoidance and follower algorithms.</li>
+<li>Created a custom image classification model in python for a drone to identify objects of interest using OpenCV and Google Coral TPU on a Raspberry Pi 4 model B.</li>
+<li><a href="https://github.com/csun-opencv/Mars-Mission-Emulation">Mars Mission Emulator ↗</a></li></ul></details>
+<details><summary><em>August 2021 – May 2023</em><b>Robotics Engineer – Smart Pallet Autonomous Robot<span>NASA JPL – California State University, Northridge Autonomy Research Center · Northridge, CA</span></b></summary>
+<ul><li>Co-led Smart Pallet project, overseeing sensor integration (multiple sonars, LiDAR, HD camera, thermal camera) with ROS (Robot Operating System) to develop an object avoidance algorithm on an Nvidia Jetson Nano.</li>
+<li>Utilized an image classification model to identify objects of interest with OpenCV.</li>
+<li>Created presentations to share and discuss progress, issues, and goals with the team.</li>
+<li><a href="https://github.com/michaelgranberryii/smart-pallet-autonomous-robot-ros-ws">Smart Pallet Autonomous Robot ↗</a></li></ul></details>
+<details><summary><em>August 2022 – December 2022</em><b>Software Engineer – PR3 Hotel Management System<span>California State University, Northridge CS · Northridge, CA</span></b></summary>
+<ul><li>Developed a hotel management system using C#, WinForms, and Google Firebase Realtime Database.</li>
+<li>Managed a team of 3 members by delegating tasks, reviewing their code, and offering feedback.</li>
+<li>Created UML class diagrams, CRC cards, and a system use case diagram to plan software development.</li>
+<li>Used Agile software engineering methodologies, Jira project management system, GIT, and GitHub to develop software.</li>
+<li><a href="https://github.com/PR3-Hotel-Manager/PR3">PR3 Hotel Management System ↗</a></li></ul></details>
+</section>
+<section id="about"><small>03 / Background</small><h2>About me</h2>
+<div class="bio"><img loading="lazy" src="images/me.jpg" alt="Michael Granberry">
+<div><p>I’m Michael, a computer engineer working on FPGA and ASIC verification at Boeing Defense, Space &amp; Security. My favorite projects connect digital logic to the physical world, from stabilizing a quadcopter to helping a robot navigate a room.</p>
+<a href="https://www.linkedin.com/in/michaelgranberryii/">LinkedIn ↗</a> &nbsp; <a href="https://www.youtube.com/@codeontheedge">YouTube ↗</a></div></div>
+<div class="columns"><div><h3>Education</h3>
+<p>California State University, Northridge · 2023<br>BS in Computer Engineering, cum laude<br>Minor in Computer Science</p>
+<p>Santa Monica College · 2020<br>AA in General Science, Honors</p>
+<a href="https://www.udemy.com/certificate/UC-cc426041-0cef-43c4-96b1-499a129aa5d1/">Embedded System Design with Xilinx Zynq SoC and Vitis IDE ↗</a> · <a href="https://github.com/michaelgranberryii/Embedded-System-Design-with-Xilinx-Zynq-SoC-and-Vitis-IDE">Code ↗</a></div>
+<div><h3>Technical skills</h3>
+<p><em>Digital design</em><br>SystemVerilog, UVM, VHDL, Vivado, Vitis, Quartus</p>
+<p><em>Embedded systems</em><br>C/C++, ARM, STM32, SPI, I²C, UART, PWM</p>
+<p><em>Robotics &amp; software</em><br>Python, ROS, OpenCV, Linux, MATLAB, C#, Git</p></div></div>
+</section></main>
+<footer><span>© <span id="year"></span> Michael Granberry</span>
+<a href="https://github.com/michaelgranberryii">GitHub ↗</a><a href="https://www.linkedin.com/in/michaelgranberryii/">LinkedIn ↗</a><a href="https://www.youtube.com/@codeontheedge">YouTube ↗</a><a href="#home">Top ↑</a></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body></html>

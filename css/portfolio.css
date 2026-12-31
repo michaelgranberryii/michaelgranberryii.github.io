@@ -79,3 +79,23 @@ footer>span{width:100%}
 .actions{font-size:14px;margin-top:22px}
 }
 @media(min-width:460px) and (max-width:740px){nav{display:grid;grid-template-columns:repeat(4,1fr)}.brand{grid-column:span 3;width:auto}.resume{justify-self:end}nav>a{text-align:center}}
+
+/* Project list toggle */
+.archive{border:0;margin-top:28px}
+.archive>summary{
+  display:flex;justify-content:center;gap:14px;
+  width:fit-content;max-width:100%;margin:auto;padding:13px 24px;
+  border:1px solid var(--blue);border-radius:8px;background:#10283c;
+  color:var(--blue);font-size:16px;font-weight:600
+}
+.archive>summary:hover,.archive>summary:focus-visible{
+  background:var(--blue);color:#061326;text-decoration:none
+}
+.archive>summary:focus-visible{outline:2px solid white;outline-offset:4px}
+.archive>summary::after{
+  content:"";position:static;margin:0 0 4px;width:8px;height:8px;
+  border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)
+}
+.archive[open]>summary::after{content:"";transform:rotate(225deg);margin:4px 0 0}
+.archive[open]>summary{margin-bottom:24px}
+.archive[open]>summary span:first-child,.archive:not([open])>summary span:last-child{display:none}

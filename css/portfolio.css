@@ -1,6 +1,37 @@
+@font-face{
+  font-family:'IBM Plex Mono';
+  font-weight:600;
+  font-display:swap;
+  src:url('../fonts/ibm-plex-mono-latin-600-normal.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Inter';
+  font-weight:400;
+  font-display:swap;
+  src:url('../fonts/inter-latin-400-normal.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Inter';
+  font-weight:600;
+  font-display:swap;
+  src:url('../fonts/inter-latin-600-normal.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Inter';
+  font-weight:700;
+  font-display:swap;
+  src:url('../fonts/inter-latin-700-normal.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Space Grotesk';
+  font-weight:700;
+  font-display:swap;
+  src:url('../fonts/space-grotesk-latin-700-normal.woff2') format('woff2');
+}
+
 :root{color-scheme:dark;--ink:#20211e;--paper:#f8f7ef;--accent:#fa5425;--rule:#676861;--coral:#ff926b;--muted:#deded5}
 *{box-sizing:border-box}
-body{margin:0;color:var(--paper);background:var(--ink);font:16px/1.6 Arial,sans-serif}
+body{margin:0;color:var(--paper);background:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
 main>section,nav,footer{width:min(1180px,89%);margin:auto}
 a,button{color:inherit;font:inherit;font-weight:600;text-underline-offset:4px}
 a:hover,button:hover,summary:hover{color:var(--coral)}
@@ -25,12 +56,12 @@ main>section:nth-of-type(even){
   padding-inline:max(5.5%, (100% - 1180px) / 2)
 }
 .hero{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(36px,5vw,78px) 0}
-small,em,figcaption,button{font:600 12px/1.55 'Courier New',monospace;text-transform:uppercase;letter-spacing:.065em}
+small,em,figcaption,button{font:600 12px/1.55 'IBM Plex Mono','Courier New',monospace;text-transform:uppercase;letter-spacing:.065em}
 small{display:flex;align-items:center;gap:10px}
 small:before{content:"";width:10px;height:10px;background:var(--accent);flex:none}
-h1,h2,h3{margin:0;line-height:1.06;letter-spacing:-.055em}
-h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400}
-h1{font-size:min(9.35vw,124px);line-height:.91;margin:30px 0}
+h1,h2,h3{margin:0;line-height:1.06;letter-spacing:-.045em}
+h1,h2,h3,.brand,.mark{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700}
+h1{font-size:min(9vw,119px);line-height:.98;margin:30px 0}
 h1 span{color:var(--accent)}
 h2{font-size:clamp(44px,5.7vw,80px);margin:14px 0 42px}
 h3{font-size:clamp(24px,2.2vw,32px);line-height:1.14}
@@ -110,7 +141,7 @@ small,figcaption,button{font-size:11px}
 @media(max-width:760px){
 .hero,.columns,.cards,.row,#projects article{grid-template-columns:1fr}
 .hero{gap:32px}
-h1{font-size:clamp(58px,18vw,110px)}
+h1{font-size:clamp(52px,17vw,104px)}
 .model{width:min(100%,490px);margin:auto}
 nav{flex-wrap:wrap;justify-content:space-between;gap:12px 6px;padding:14px 0}
 .brand{order:-2;width:calc(100% - 115px);font-size:16px}

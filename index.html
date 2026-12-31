@@ -6,11 +6,11 @@
 <title>FPGA Design &amp; Verification Engineer | Michael Granberry</title>
 <meta name="description" content="Michael Granberry designs FPGA prototypes at Boeing. Explore his SystemVerilog RTL, PCIe integration, UVM verification and flight controller projects.">
 <link rel="icon" href="images/favicon.ico">
-<link rel="stylesheet" href="css/portfolio.css?v=217766a5">
+<link rel="stylesheet" href="css/portfolio.css?v=studio">
 </head>
 <body id="home">
 <header><nav>
-<a class="brand" href="#home"><img src="images/Artboard%201@4x.png" alt="">Michael Granberry</a>
+<a class="brand" href="#home"><span class="mark">MG</span> <span>Michael Granberry</span></a>
 <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#about">About</a>
 <a class="resume" href="michael-granberry.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
 </nav></header>
@@ -19,8 +19,53 @@
 <div><small>FPGA Design &amp; Verification Engineer</small>
 <h1>Michael<br>Granberry<span>.</span></h1>
 <p>I design and verify digital systems at Boeing. Outside of work, I build flight controllers and autonomous robots.</p>
-<div class="actions"><a class="primary" href="#projects">View projects ↓</a><a href="https://github.com/michaelgranberryii" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
-<img src="images/fpga-fabric.svg" alt="">
+<div class="actions"><a class="primary" href="#projects">Explore projects ↓</a><a href="https://github.com/michaelgranberryii" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+<figure class="model">
+<svg viewBox="0 0 560 450" role="img" aria-label="Illustration of an FPGA package with a silicon die, substrate and solder balls">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#cbc7be"/></pattern>
+<pattern id="pins" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="5" fill="#222321"/><circle cx="7" cy="6" r="2" fill="#fffaf1"/></pattern>
+<pattern id="logic" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#ff5926"/><path d="M0 0H32V32H0Z M4 4H16V16H4Z M20 4V17M25 4V17M4 21H27M4 26H27" fill="none" stroke="#932d11" stroke-width="1.3"/><rect x="5" y="5" width="9" height="9" fill="#ff9860"/></pattern>
+<path id="trace" d="M-65 -62V-86L-96 -117V-136M-54 -62V-90L-77 -113V-134M-42 -62V-104L-56 -118V-136M-29 -62V-131M-16 -62V-114L-6 -124V-136M-4 -62V-90L14 -108V-135M10 -62V-89L31 -110V-135M24 -62V-84L48 -108V-135M38 -62V-83L67 -112V-135M52 -62V-81L86 -115V-135M65 -62V-79L105 -119V-135" fill="none"/>
+<g id="routes"><use href="#trace"/><use href="#trace" transform="rotate(90)"/><use href="#trace" transform="rotate(180)"/><use href="#trace" transform="rotate(270)"/></g>
+</defs>
+<rect width="560" height="450" fill="url(#dots)"/>
+<path d="M10 15h12m-6 -6v12M538 15h12m-6 -6v12M10 435h12m-6 -6v12M538 435h12m-6 -6v12" stroke="currentColor"/>
+<g stroke="#242622" stroke-linejoin="round">
+<path d="M280 163L500 287 280 420 60 287Z" stroke="none" fill="#25231c" opacity=".08"/>
+<g transform="translate(280 282) scale(1 .56) rotate(45)"><rect x="-144" y="-144" width="288" height="288" stroke="none" fill="url(#pins)"/></g>
+<g id="board">
+<path d="M65 208v15l215 121 215-121v-15" fill="#242622"/>
+<path d="M65 215l215 121 215-121" stroke="#faf7ed" fill="none"/>
+<g transform="translate(280 208) scale(1 .56) rotate(45)">
+<rect x="-152" y="-152" width="304" height="304" fill="#faf8ee" stroke-width="3"/>
+<rect x="-142" y="-142" width="284" height="284" fill="none"/>
+<use href="#routes" stroke-width="2"/>
+<rect x="-70" y="-70" width="140" height="140" fill="#282923"/>
+<rect x="-62" y="-62" width="124" height="124" fill="url(#pins)"/>
+<circle cx="-128" cy="128" r="7" fill="#fc5424"/>
+</g></g>
+<g id="die">
+<path d="M166 92v13l114 64 114-64V92" fill="#8c2b11" stroke-width="2"/>
+<g transform="translate(280 92) scale(1 .56) rotate(45)">
+<rect x="-81" y="-81" width="162" height="162" fill="url(#logic)" stroke-width="3"/>
+<path d="M-80 -32H80M-80 32H80M-32 -80V80M32 -80V80" stroke="#69240e" stroke-width="4"/>
+</g></g></g>
+<g id="notes" font-family="monospace" font-size="13" fill="#252621">
+<path d="M25 86H117L177 97M425 163L466 120H540M393 337L446 383H532" fill="none" stroke="currentColor"/>
+<text x="25" y="78">01 / DIE</text><text x="540" y="111" text-anchor="end">02 / SUBSTRATE</text><text x="532" y="402" text-anchor="end">03 / BGA</text>
+</g></svg>
+<figcaption><span>Fig. 01 &nbsp; FPGA package</span><button type="button" hidden>Assemble ↘</button></figcaption>
+</figure>
+<script>
+const model = document.querySelector('.model')
+const toggle = model.querySelector('button')
+toggle.hidden = false
+toggle.onclick = () => {
+  const assembled = model.classList.toggle('assembled')
+  toggle.textContent = assembled ? 'Explode ↗' : 'Assemble ↘'
+}
+</script>
 </section>
 <section id="projects"><small>01 / Portfolio</small><h2>Featured projects</h2>
 <div class="cards">

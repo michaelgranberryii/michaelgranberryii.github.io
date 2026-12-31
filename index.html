@@ -21,41 +21,84 @@
 <p>I design and verify digital systems at Boeing. Outside of work, I build flight controllers and autonomous robots.</p>
 <div class="actions"><a class="primary" href="#projects">Explore projects ↓</a><a href="https://github.com/michaelgranberryii" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
 <figure class="model">
-<svg viewBox="0 0 560 450" role="img" aria-label="Illustration of an FPGA package with a silicon die, substrate and solder balls">
+<svg viewBox="0 0 560 460" role="img" aria-labelledby="stack-title stack-desc">
+<title id="stack-title">From FPGA to flying robot</title>
+<desc id="stack-desc">A conceptual quadcopter system with FPGA logic, bare-metal firmware, an operating system and onboard sensors.</desc>
 <defs>
-<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#cbc7be"/></pattern>
-<pattern id="pins" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="5" fill="#222321"/><circle cx="7" cy="6" r="2" fill="#fffaf1"/></pattern>
-<pattern id="logic" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#ff5926"/><path d="M0 0H32V32H0Z M4 4H16V16H4Z M20 4V17M25 4V17M4 21H27M4 26H27" fill="none" stroke="#932d11" stroke-width="1.3"/><rect x="5" y="5" width="9" height="9" fill="#ff9860"/></pattern>
-<path id="trace" d="M-65 -62V-86L-96 -117V-136M-54 -62V-90L-77 -113V-134M-42 -62V-104L-56 -118V-136M-29 -62V-131M-16 -62V-114L-6 -124V-136M-4 -62V-90L14 -108V-135M10 -62V-89L31 -110V-135M24 -62V-84L48 -108V-135M38 -62V-83L67 -112V-135M52 -62V-81L86 -115V-135M65 -62V-79L105 -119V-135" fill="none"/>
-<g id="routes"><use href="#trace"/><use href="#trace" transform="rotate(90)"/><use href="#trace" transform="rotate(180)"/><use href="#trace" transform="rotate(270)"/></g>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#50514b"/></pattern>
+  <pattern id="cells" width="12" height="12" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="9" height="9" fill="#ff926b" stroke="#20211e"/></pattern>
+  <g id="deck" stroke="#161714" stroke-width="2" stroke-linejoin="round">
+    <path d="M-138 0v11L0 55 138 11V0" fill="#55554e"/>
+    <path d="M-138 0L0 -44 138 0 0 44Z" fill="currentColor"/>
+    <path d="M-114 0L0 -36 114 0 0 36Z" stroke-width="1" fill="none"/>
+    <path d="M-136 6L0 49 136 6" stroke="currentColor" stroke-width="1" fill="none"/>
+    <circle cx="-124" r="2"/><circle cx="124" r="2"/>
+  </g>
+  <g id="motor">
+    <path d="M-10 -12V4Q0 11 10 4V-12" fill="#ff7847" stroke="#171814" stroke-width="2"/>
+    <ellipse cy="-12" rx="10" ry="5" fill="#f8f7ef" stroke="#20211e"/>
+    <g transform="translate(0 -17) scale(1 .31)">
+      <circle r="47" stroke="#ff926b" stroke-dasharray="4 6" fill="none" stroke-width="2"/>
+      <g class="blade"><path d="M0 0Q-40 -19 -45 -3Q-45 5 0 0Q40 19 45 3Q45 -5 0 0" fill="#f8f7ef"/></g>
+      <circle r="7" fill="#ff7847"/>
+    </g>
+  </g>
+  <g id="lens" stroke="#171814" stroke-width="2">
+    <path d="M-17 -14V0C-17 13 17 13 17 0V-14" fill="#777970"/>
+    <ellipse cy="-14" rx="17" ry="10" fill="#faf7ed"/>
+    <ellipse cy="-14" rx="11" ry="6" fill="#20211e"/>
+    <ellipse cx="-3" cy="-16" rx="4" ry="2" fill="#ff926b"/>
+  </g>
 </defs>
-<rect width="560" height="450" fill="url(#dots)"/>
-<path d="M10 15h12m-6 -6v12M538 15h12m-6 -6v12M10 435h12m-6 -6v12M538 435h12m-6 -6v12" stroke="currentColor"/>
-<g stroke="#242622" stroke-linejoin="round">
-<path d="M280 163L500 287 280 420 60 287Z" stroke="none" fill="#25231c" opacity=".08"/>
-<g transform="translate(280 282) scale(1 .56) rotate(45)"><rect x="-144" y="-144" width="288" height="288" stroke="none" fill="url(#pins)"/></g>
-<g id="board">
-<path d="M65 208v15l215 121 215-121v-15" fill="#242622"/>
-<path d="M65 215l215 121 215-121" stroke="#faf7ed" fill="none"/>
-<g transform="translate(280 208) scale(1 .56) rotate(45)">
-<rect x="-152" y="-152" width="304" height="304" fill="#faf8ee" stroke-width="3"/>
-<rect x="-142" y="-142" width="284" height="284" fill="none"/>
-<use href="#routes" stroke-width="2"/>
-<rect x="-70" y="-70" width="140" height="140" fill="#282923"/>
-<rect x="-62" y="-62" width="124" height="124" fill="url(#pins)"/>
-<circle cx="-128" cy="128" r="7" fill="#fc5424"/>
-</g></g>
-<g id="die">
-<path d="M166 92v13l114 64 114-64V92" fill="#8c2b11" stroke-width="2"/>
-<g transform="translate(280 92) scale(1 .56) rotate(45)">
-<rect x="-81" y="-81" width="162" height="162" fill="url(#logic)" stroke-width="3"/>
-<path d="M-80 -32H80M-80 32H80M-32 -80V80M32 -80V80" stroke="#69240e" stroke-width="4"/>
-</g></g></g>
-<g id="notes" font-family="monospace" font-size="13" fill="#252621">
-<path d="M25 86H117L177 97M425 163L466 120H540M393 337L446 383H532" fill="none" stroke="currentColor"/>
-<text x="25" y="78">01 / DIE</text><text x="540" y="111" text-anchor="end">02 / SUBSTRATE</text><text x="532" y="402" text-anchor="end">03 / BGA</text>
-</g></svg>
-<figcaption><span>Fig. 01 &nbsp; FPGA package</span><button type="button" hidden>Assemble ↘</button></figcaption>
+<rect width="560" height="460" fill="url(#dots)"/>
+<g transform="translate(280 0)">
+  <path class="guides" d="M-110 145V400M110 145V400M0 95V400" fill="none" stroke="#aaa99e" stroke-dasharray="3 6"/>
+  <g transform="translate(0 392)">
+    <use href="#deck" color="#ff8858"/>
+    <g transform="scale(1 .32) rotate(45)">
+      <rect x="-55" y="-55" width="110" height="110" fill="url(#cells)" stroke="#20211e" stroke-width="5"/>
+      <path d="M-95 -35H-55M-95 -15H-55M-95 5H-55M-95 25H-55M95 -35H55M95 -15H55M95 5H55M95 25H55M-30 -95V-55M0 -95V-55M30 -95V-55M-30 95V55M0 95V55M30 95V55" stroke="#20211e" stroke-width="4"/>
+    </g>
+  </g>
+  <g class="layer firmware">
+    <use href="#deck" color="#f8f7ef"/>
+    <path d="M-19 -14L-50 0 -19 14M19 -14L50 0 19 14M9 -19L-9 19" fill="none" stroke="#20211e" stroke-width="6"/>
+  </g>
+  <g class="layer os">
+    <use href="#deck" color="#ff926b"/>
+    <g transform="matrix(1 .28 -.8 .42 -19 -24)">
+      <rect width="80" height="60" rx="4" fill="#20211e"/>
+      <path d="M3 14H77M12 23L24 34 12 45M30 45H51" stroke="#f8f7ef" stroke-width="4" fill="none"/>
+      <circle cx="9" cy="7" r="3" fill="#ff926b"/>
+    </g>
+  </g>
+  <g class="layer sensors">
+    <use href="#deck" color="#f8f7ef"/>
+    <use href="#lens" x="-26" y="5"/><use href="#lens" x="26" y="5"/>
+    <path d="M-10 -25Q0 -32 10 -25M-17 -31Q0 -43 17 -31M-24 -37Q0 -54 24 -37" stroke="#ff632b" stroke-width="3" fill="none"/>
+  </g>
+  <g class="aircraft">
+    <use href="#motor" x="-59" y="-24"/><use href="#motor" x="87" y="-16"/>
+    <path d="M-59 -24L59 24M87 -16L-87 16" stroke="#151612" stroke-width="15"/>
+    <path d="M-59 -24L59 24M87 -16L-87 16" stroke="#f8f7ef" stroke-width="8"/>
+    <path d="M-29 6L-38 28H-20M29 6L38 28H20" stroke="#f8f7ef" stroke-width="4" fill="none"/>
+    <path d="M-41 -5L-25 -20 15 -20 43 -5 30 13 -19 16Z" fill="#ff7643" stroke="#20211e" stroke-width="3"/>
+    <path d="M-41 -5L-16 3 43 -5 30 13 -19 16Z" fill="#a53a16"/>
+    <path d="M-19 -12H12L19 -8H-12Z" fill="#20211e"/>
+    <circle cy="13" r="10" fill="#20211e" stroke="#f8f7ef" stroke-width="2"/><circle cy="13" r="4" fill="#ff926b"/>
+    <use href="#motor" x="-87" y="16"/><use href="#motor" x="59" y="24"/>
+  </g>
+</g>
+<g class="guides" font-family="monospace" font-size="17" font-weight="bold" fill="#f8f7ef">
+  <path d="M12 386H106L143 392M547 299H457L418 313M12 222H104L143 234M548 143H457L418 155M12 61H98L137 77" fill="none" stroke="#ff926b" stroke-width="1.5"/>
+  <text x="12" y="377">01 FPGA</text>
+  <text x="548" y="289" text-anchor="end">02 BARE METAL</text>
+  <text x="12" y="213">03 OS</text>
+  <text x="548" y="134" text-anchor="end">04 SENSORS</text>
+  <text x="12" y="52">05 ROBOT</text>
+</g>
+</svg>
+<figcaption><span>Fig. 01 &nbsp; Robotics stack</span><button type="button" hidden>Assemble ↘</button></figcaption>
 </figure>
 <script>
 const model = document.querySelector('.model')
@@ -63,7 +106,7 @@ const toggle = model.querySelector('button')
 toggle.hidden = false
 toggle.onclick = () => {
   const assembled = model.classList.toggle('assembled')
-  toggle.textContent = assembled ? 'Explode ↗' : 'Assemble ↘'
+  toggle.textContent = assembled ? 'Separate ↗' : 'Assemble ↘'
 }
 </script>
 </section>

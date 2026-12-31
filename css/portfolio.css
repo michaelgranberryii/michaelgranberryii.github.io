@@ -1,10 +1,10 @@
-:root{--ink:#20211e;--paper:#f8f7ef;--accent:#fa5425;--rule:#cacac0;--rust:#a8320c}
+:root{color-scheme:dark;--ink:#20211e;--paper:#f8f7ef;--accent:#fa5425;--rule:#676861;--coral:#ff926b;--muted:#deded5}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 Arial,sans-serif}
-main,nav,footer{width:min(1180px,89%);margin:auto}
+body{margin:0;color:var(--paper);background:var(--ink);font:16px/1.6 Arial,sans-serif}
+main>section,nav,footer{width:min(1180px,89%);margin:auto}
 a,button{color:inherit;font:inherit;font-weight:600;text-underline-offset:4px}
-a:hover,button:hover,summary:hover{color:var(--rust)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+a:hover,button:hover,summary:hover{color:var(--coral)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:5px}
 nav,footer,.brand,.actions,aside,figcaption,summary{display:flex;align-items:center;gap:24px}
 nav,footer{font-size:14px;padding:22px 0}
 nav a,.actions a,footer a{text-decoration:none}
@@ -12,8 +12,18 @@ nav a,.actions a,footer a{text-decoration:none}
 .brand{gap:12px;font-size:18px;letter-spacing:-.05em}
 .mark{background:var(--accent);color:#151511;font:bold 18px/38px Arial;text-align:center;width:42px;letter-spacing:-2px;clip-path:polygon(0 0,100% 0,100% 78%,78% 100%,0 100%)}
 .resume,.archive summary{border:1px solid;padding:9px 17px;border-radius:32px}
-section,footer{border-top:1px solid}
+.hero,.study,footer{border-top:1px solid var(--rule)}
 section{padding:72px 0}
+main>section:nth-of-type(even){
+  color-scheme:light;
+  --coral:#aa3513;
+  --muted:#494a43;
+  --rule:#c8c8bc;
+  background:var(--paper);
+  color:var(--ink);
+  width:100%;
+  padding-inline:max(5.5%, (100% - 1180px) / 2)
+}
 .hero{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(36px,5vw,78px) 0}
 small,em,figcaption,button{font:600 12px/1.55 'Courier New',monospace;text-transform:uppercase;letter-spacing:.065em}
 small{display:flex;align-items:center;gap:10px}
@@ -24,26 +34,37 @@ h1{font-size:min(9.35vw,124px);line-height:.91;margin:30px 0}
 h1 span{color:var(--accent)}
 h2{font-size:clamp(44px,5.7vw,80px);margin:14px 0 42px}
 h3{font-size:clamp(24px,2.2vw,32px);line-height:1.14}
-p,li,b span{color:#494a43}
+p,li,b span{color:var(--muted)}
 .hero p,.bio p,.study p{font-size:clamp(17px,1.55vw,21px);max-width:43ch}
 .actions{margin-top:32px;font-size:15px}
-.primary,.archive summary{background:var(--ink);color:var(--paper);padding:14px 23px;border-radius:40px}
-.primary:hover,.archive summary:hover,.resume:hover{background:var(--accent);color:var(--ink)}
+.primary,.archive summary{background:#ff926b;color:var(--ink);padding:14px 23px;border-radius:40px}
+.archive summary:hover{background:var(--ink);color:var(--paper)}
+.primary:hover,.resume:hover{background:var(--paper);color:var(--ink)}
 .model{margin:0}
 .model svg{display:block;width:100%}
 figcaption{justify-content:space-between;border-top:1px solid var(--rule);padding-top:12px;margin-top:10px}
-button{background:none;cursor:pointer;border:none;padding:6px 0;color:var(--rust)}
-#board,#die,#notes{transition:transform .55s ease,opacity .3s}
-.assembled #board{transform:translateY(52px)}
-.assembled #die{transform:translateY(152px)}
-.assembled #notes{opacity:0}
-@media(prefers-reduced-motion:reduce){#board,#die,#notes{transition:none}}
+button{background:none;cursor:pointer;border:none;padding:6px 0;color:var(--coral)}
+/* Stack layers share the FPGA base's horizontal center. */
+.firmware{--y:313px;--packed:376px}
+.os{--y:234px;--packed:360px}
+.sensors{--y:155px;--packed:344px}
+.aircraft{--y:74px;--packed:194px}
+.layer,.aircraft{transform:translateY(var(--y))}
+.assembled :is(.layer,.aircraft){transform:translateY(var(--packed))}
+.assembled .guides{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+  .layer,.aircraft{transition:transform .75s cubic-bezier(.5,0,.2,1)}
+  .guides{transition:opacity .2s .6s}
+  .assembled .guides{transition-delay:0s}
+  .assembled .blade{animation:spin .24s linear 16}
+  @keyframes spin{to{transform:rotate(360deg)}}
+}
 .cards,.columns,.bio,.row{display:grid;gap:30px}
 .cards{grid-template-columns:repeat(3,1fr)}
 article,article div{display:flex;flex-direction:column}
 article div{flex:1}
 article img{width:100%;aspect-ratio:1.46;object-fit:cover;background:white;border:1px solid var(--rule);margin-bottom:22px}
-em{color:var(--rust)}
+em{color:var(--coral)}
 article h3{margin-top:10px}
 aside,article div>a{margin-top:auto;font-size:14px}
 .archive{margin-top:42px;border:none}
@@ -66,10 +87,7 @@ ul{max-width:75ch;margin:0 4% 34px calc(26% + 24px);padding-left:18px}
 li{margin-bottom:10px}
 li::marker{color:var(--accent)}
 .group{margin:48px 0 24px}
-#awards{background:#20211e;color:var(--paper);box-shadow:0 0 0 100vmax #20211e;clip-path:inset(0 -100vmax)}
-#awards article{border-top:1px solid #676861;padding-top:20px}
-#awards p{color:#deded5}
-#awards em,#awards a:hover{color:#ff926b}
+#awards article{border-top:1px solid var(--rule);padding-top:20px}
 .bio{grid-template-columns:27% 1fr;gap:6%;align-items:center}
 .bio img{width:100%;filter:grayscale(1);aspect-ratio:1;object-fit:cover}
 .bio p{max-width:62ch;margin-top:0}

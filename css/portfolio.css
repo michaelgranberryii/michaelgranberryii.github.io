@@ -45,6 +45,7 @@ nav a,.actions a,footer a{text-decoration:none}
 .resume,.archive summary{border:1px solid;padding:9px 17px;border-radius:32px}
 .hero,.study,footer{border-top:1px solid var(--rule)}
 section{padding:72px 0}
+main>section[id]{padding-top:clamp(32px,4.5vw,56px)}
 main>section:nth-of-type(even){
   color-scheme:light;
   --coral:#aa3513;
@@ -62,8 +63,7 @@ small:before{content:"";width:10px;height:10px;background:var(--accent);flex:non
 h1,h2,h3{margin:0;line-height:1.06;letter-spacing:-.045em}
 h1,h2,h3,.brand,.mark{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700}
 h1{font-size:min(9vw,119px);line-height:.98;margin:30px 0}
-h1 span{color:var(--accent)}
-h2{font-size:clamp(44px,5.7vw,80px);margin:14px 0 42px}
+h2{font-size:clamp(44px,5.7vw,80px);margin:0 0 clamp(24px,3.2vw,42px)}
 h3{font-size:clamp(24px,2.2vw,32px);line-height:1.14}
 p,li,b span{color:var(--muted)}
 .hero p,.bio p,.study p{font-size:clamp(17px,1.55vw,21px);max-width:43ch}
